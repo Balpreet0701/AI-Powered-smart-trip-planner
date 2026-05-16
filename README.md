@@ -77,7 +77,7 @@ dotnet --version
 Clone the repository:
 
 ```bash
-git clone https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
+git clone https://github.com/Balpreet0701/AI-Powered-smart-trip-planner.git
 cd AI-Powered-smart-trip-planner
 ```
 
@@ -130,7 +130,7 @@ http://localhost:5000
 If the online GitHub repository is empty, run these commands from the project folder:
 
 ```bash
-git remote add origin https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
+git remote add origin https://github.com/Balpreet0701/AI-Powered-smart-trip-planner.git
 git branch -M main
 git push -u origin main
 ```

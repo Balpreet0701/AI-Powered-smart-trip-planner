@@ -50,7 +50,7 @@ If all commands show version numbers, your system is ready.
 
 Run:
 
-git clone https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
+git clone https://github.com/Balpreet0701/AI-Powered-smart-trip-planner.git
 cd AI-Powered-smart-trip-planner
 
 If you are cloning from Balpreet's GitHub, use that repository URL instead.
