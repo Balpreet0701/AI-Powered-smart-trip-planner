@@ -1,0 +1,147 @@
+AI Powered Smart Trip Planner - Installation And Run Steps
+==========================================================
+
+Project:
+AI Powered Smart Trip Planner
+
+Description:
+This is a full-stack project with a React frontend and Node.js/Express backend.
+It generates personalized travel itineraries based on destination, budget,
+trip duration, travelers, pace, and interests.
+
+
+1. Software To Install
+----------------------
+
+Install these before running the project:
+
+1. Git
+   Download: https://git-scm.com/downloads
+
+2. Node.js LTS 20 or newer
+   Download: https://nodejs.org/
+
+3. npm
+   npm comes automatically with Node.js.
+
+4. VS Code
+   Optional, but recommended.
+   Download: https://code.visualstudio.com/
+
+
+2. Check Installation
+---------------------
+
+Open Command Prompt or PowerShell and run:
+
+git --version
+node --version
+npm --version
+
+If all three commands show version numbers, your system is ready.
+
+
+3. Clone The Project
+--------------------
+
+Run:
+
+git clone https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
+cd AI-Powered-smart-trip-planner
+
+If you are cloning from Balpreet's GitHub, use that repository URL instead.
+
+
+4. Install Project Dependencies
+-------------------------------
+
+Run this from the main project folder:
+
+npm run install:all
+
+This installs dependencies for both:
+- backend
+- frontend
+
+
+5. Create Backend Environment File
+----------------------------------
+
+Run:
+
+copy backend\.env.example backend\.env
+
+The project uses public APIs, so no API key is required for the basic demo.
+
+
+6. Start The Project
+--------------------
+
+Run:
+
+npm run dev
+
+This starts both servers:
+
+Frontend:
+http://localhost:5173
+
+Backend:
+http://localhost:5000
+
+
+7. Open The App
+---------------
+
+Open this URL in your browser:
+
+http://localhost:5173
+
+
+8. Backend Health Check
+-----------------------
+
+Open:
+
+http://localhost:5000/api/health
+
+If it shows status "ok", the backend is running correctly.
+
+
+9. Important Notes
+------------------
+
+localhost works only while the project is running on your own computer.
+
+If you close the terminal or restart your computer, run this again:
+
+npm run dev
+
+Do not upload node_modules to GitHub.
+The project already includes .gitignore to avoid uploading node_modules.
+
+
+10. Common Issues
+-----------------
+
+Issue:
+npm is not recognized
+
+Solution:
+Install Node.js LTS and restart your terminal.
+
+Issue:
+localhost:5173 does not open
+
+Solution:
+Make sure npm run dev is still running.
+
+Issue:
+Backend is not responding
+
+Solution:
+Check this URL:
+http://localhost:5000/api/health
+
+If it does not open, restart the project using:
+npm run dev
