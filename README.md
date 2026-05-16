@@ -69,8 +69,8 @@ npm --version
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-powered-smart-trip-planner.git
-cd ai-powered-smart-trip-planner
+git clone https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
+cd AI-Powered-smart-trip-planner
 ```
 
 Install dependencies:
@@ -108,12 +108,10 @@ http://localhost:5000/api/health
 If the online GitHub repository is empty, run these commands from the project folder:
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/ai-powered-smart-trip-planner.git
+git remote add origin https://github.com/TanveerSinghKh/AI-Powered-smart-trip-planner.git
 git branch -M main
 git push -u origin main
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 If Git asks for login, sign in with Git Credential Manager or use a GitHub personal access token.
 
