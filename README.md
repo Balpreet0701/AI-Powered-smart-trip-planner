@@ -19,7 +19,8 @@ The app integrates public external APIs for real-time weather, places, geocoding
 ## Tech Stack
 
 - Frontend: React, Vite, CSS
-- Backend: Node.js, Express
+- Backend option 1: Node.js, Express
+- Backend option 2: ASP.NET Core Web API, .NET 8
 - APIs: Open-Meteo, Nominatim, Overpass, OSRM
 
 ## Project Structure
@@ -33,6 +34,11 @@ The app integrates public external APIs for real-time weather, places, geocoding
 │       ├── services
 │       ├── utils
 │       └── server.js
+├── dotnet-backend
+│   ├── SmartTripPlanner.Api.csproj
+│   ├── Program.cs
+│   ├── Models
+│   └── Services
 ├── frontend
 │   ├── package.json
 │   ├── index.html
@@ -54,6 +60,7 @@ Install these on your local system:
 - Git: https://git-scm.com/downloads
 - Node.js LTS, version 20 or newer: https://nodejs.org/
 - npm, which is installed automatically with Node.js
+- .NET 8 SDK: https://dotnet.microsoft.com/download/dotnet/8.0
 - A code editor such as VS Code
 
 Check installation:
@@ -62,6 +69,7 @@ Check installation:
 git --version
 node --version
 npm --version
+dotnet --version
 ```
 
 ### After Cloning The Project
@@ -91,6 +99,14 @@ Start backend and frontend together:
 npm run dev
 ```
 
+To run the .NET backend with the same React frontend:
+
+```bash
+npm run install:all
+npm run install:dotnet
+npm run dev:dotnet
+```
+
 Open the frontend:
 
 ```text
@@ -101,6 +117,12 @@ Backend health check:
 
 ```text
 http://localhost:5000/api/health
+```
+
+.NET backend root page:
+
+```text
+http://localhost:5000
 ```
 
 ## Push This Project To A New GitHub Repository

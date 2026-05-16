@@ -6,8 +6,11 @@
   "scripts": {
     "install:all": "npm install --prefix backend && npm install --prefix frontend",
     "dev": "node scripts/dev.mjs",
+    "dev:dotnet": "node scripts/dev-dotnet.mjs",
     "dev:backend": "npm run dev --prefix backend",
+    "dev:dotnet-backend": "dotnet run --project dotnet-backend/SmartTripPlanner.Api.csproj --urls http://localhost:5000",
     "dev:frontend": "npm run dev --prefix frontend",
+    "install:dotnet": "dotnet restore dotnet-backend/SmartTripPlanner.Api.csproj",
     "start": "npm start --prefix backend",
     "build": "npm run build --prefix frontend"
   },

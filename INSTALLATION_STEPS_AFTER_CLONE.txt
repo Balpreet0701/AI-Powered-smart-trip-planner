@@ -24,7 +24,10 @@ Install these before running the project:
 3. npm
    npm comes automatically with Node.js.
 
-4. VS Code
+4. .NET 8 SDK
+   Download: https://dotnet.microsoft.com/download/dotnet/8.0
+
+5. VS Code
    Optional, but recommended.
    Download: https://code.visualstudio.com/
 
@@ -37,8 +40,9 @@ Open Command Prompt or PowerShell and run:
 git --version
 node --version
 npm --version
+dotnet --version
 
-If all three commands show version numbers, your system is ready.
+If all commands show version numbers, your system is ready.
 
 
 3. Clone The Project
@@ -63,6 +67,10 @@ This installs dependencies for both:
 - backend
 - frontend
 
+For the .NET backend, also run:
+
+npm run install:dotnet
+
 
 5. Create Backend Environment File
 ----------------------------------
@@ -74,8 +82,8 @@ copy backend\.env.example backend\.env
 The project uses public APIs, so no API key is required for the basic demo.
 
 
-6. Start The Project
---------------------
+6. Start The Project With Node Backend
+--------------------------------------
 
 Run:
 
@@ -90,7 +98,23 @@ Backend:
 http://localhost:5000
 
 
-7. Open The App
+7. Start The Project With .NET Backend
+--------------------------------------
+
+If you want to run the React frontend with the .NET backend, run:
+
+npm run dev:dotnet
+
+This starts:
+
+React frontend:
+http://localhost:5173
+
+.NET backend:
+http://localhost:5000
+
+
+8. Open The App
 ---------------
 
 Open this URL in your browser:
@@ -98,7 +122,7 @@ Open this URL in your browser:
 http://localhost:5173
 
 
-8. Backend Health Check
+9. Backend Health Check
 -----------------------
 
 Open:
@@ -108,7 +132,7 @@ http://localhost:5000/api/health
 If it shows status "ok", the backend is running correctly.
 
 
-9. Important Notes
+10. Important Notes
 ------------------
 
 localhost works only while the project is running on your own computer.
@@ -117,11 +141,15 @@ If you close the terminal or restart your computer, run this again:
 
 npm run dev
 
+For the .NET version, run:
+
+npm run dev:dotnet
+
 Do not upload node_modules to GitHub.
 The project already includes .gitignore to avoid uploading node_modules.
 
 
-10. Common Issues
+11. Common Issues
 -----------------
 
 Issue:
